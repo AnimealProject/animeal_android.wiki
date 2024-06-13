@@ -1,1 +1,1 @@
-Welcome to the animeal_android wiki!
+* [Contributing](https://github.com/AnimealProject/animeal_android/wiki/Contributing)
